@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: mcp-server
+
+logging:
+  level:
+    com.example.mcp: DEBUG
+    org.springframework.web: INFO
